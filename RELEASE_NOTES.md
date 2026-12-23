@@ -1,3 +1,12 @@
+# B.I.Lab 2.2.0 — release notes
+
+Deep-link and channel hand-off update.
+
+- **Deep links into the app**: `bilab://open/coach`, `/challenges`, `/challenges?track=iot`, `/track/{id}`, `/challenge/{id}` (also `/program/{id}`), `/badges`, `/profile`.
+- **Verified web links**: `https://fadil369.github.io/bilab/app/?to=challenge/bedsense` opens the app through Android App Links (`autoVerify`, `assetlinks.json` published at the domain root) and falls back to an install page when the app is absent.
+- **Safe error state**: unknown targets show a localized "link doesn't point to anything" message and never open an empty screen.
+- Version 2.2.0, versionCode 5, package `com.brainsait.bilab`; signed with the same release key as 2.0.0/2.1.0.
+
 # B.I.Lab 2.1.0 — release notes
 
 Coach identity and store-readiness update.

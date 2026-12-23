@@ -83,6 +83,7 @@
     <string name="profile_dialect_hint">اللهجة التدريبية</string>
     <string name="share_chooser">شارك تقدمك</string>
 
+    <string name="link_invalid">هذا الرابط لا يشير إلى أي شيء في B.I.Lab.</string>
     <!-- Content descriptions -->
     <string name="cd_orcid">افتح ملف ORCID</string>
     <string name="cd_coach_avatar">صورة Dr.El fadil (د. الفاضل)</string>

@@ -1,5 +1,6 @@
 package com.brainsait.bilab
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
@@ -9,11 +10,14 @@ import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
 import androidx.fragment.app.Fragment
+import com.brainsait.bilab.data.DeepLink
+import com.brainsait.bilab.data.DeepLinks
 import com.brainsait.bilab.databinding.ActivityMainBinding
 import com.brainsait.bilab.ui.badges.BadgesFragment
 import com.brainsait.bilab.ui.challenges.ChallengesFragment
 import com.brainsait.bilab.ui.home.HomeFragment
 import com.brainsait.bilab.ui.profile.ProfileFragment
+import com.brainsait.bilab.util.snack
 
 class MainActivity : AppCompatActivity() {
 
@@ -60,6 +64,44 @@ class MainActivity : AppCompatActivity() {
                 }
             }
         })
+
+        // Deep links (Telegram / Lark / web router). Only on a fresh launch; a
+        // configuration change restores state instead of re-navigating.
+        handleDeepLink(intent, savedInstanceState == null)
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        handleDeepLink(intent, true)
+    }
+
+    private fun handleDeepLink(intent: Intent?, allow: Boolean) {
+        if (!allow || intent?.data == null) return
+        routeTo(DeepLinks.parse(intent.dataString))
+    }
+
+    private fun routeTo(link: DeepLink) {
+        when (link) {
+            DeepLink.Coach -> openTab(0)
+            DeepLink.Challenges -> openTab(1)
+            DeepLink.Badges -> openTab(2)
+            DeepLink.Profile -> openTab(3)
+            is DeepLink.Track -> {
+                openTab(1)
+                (supportFragmentManager.findFragmentByTag(TAGS[1]) as? ChallengesFragment)
+                    ?.selectTrack(link.trackId)
+            }
+            is DeepLink.Challenge -> {
+                openTab(1)
+                (supportFragmentManager.findFragmentByTag(TAGS[1]) as? ChallengesFragment)
+                    ?.showChallenge(link.id)
+            }
+            DeepLink.Invalid -> binding.root.snack(
+                getString(R.string.link_invalid),
+                findViewById(R.id.bottom_nav)
+            )
+        }
     }
 
     override fun onSaveInstanceState(outState: Bundle) {

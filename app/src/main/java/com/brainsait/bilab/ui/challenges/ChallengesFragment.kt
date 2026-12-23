@@ -27,6 +27,8 @@ class ChallengesFragment : Fragment() {
     private lateinit var adapter: ChallengeAdapter
     private var selectedTrack: String? = null
     private var state: ProgressState = ProgressState()
+    private var pendingChallengeId: String? = null
+    private var pendingTrackId: String? = null
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -55,6 +57,34 @@ class ChallengesFragment : Fragment() {
                     state = s
                     render()
                 }
+            }
+        }
+
+        pendingTrackId?.let { track -> pendingTrackId = null; selectTrack(track) }
+        pendingChallengeId?.let { id -> pendingChallengeId = null; openSheet(id) }
+    }
+
+    /** Opens a challenge sheet from a deep link; queues until the view exists. */
+    fun showChallenge(challengeId: String) {
+        if (_binding == null) {
+            pendingChallengeId = challengeId
+            return
+        }
+        openSheet(challengeId)
+    }
+
+    /** Selects a track filter chip from a deep link; queues until chips are built. */
+    fun selectTrack(trackId: String) {
+        val group = _binding?.trackGroup
+        if (group == null) {
+            pendingTrackId = trackId
+            return
+        }
+        for (i in 0 until group.childCount) {
+            val chip = group.getChildAt(i) as? Chip ?: continue
+            if (chip.tag == trackId) {
+                group.check(chip.id)
+                return
             }
         }
     }
@@ -111,8 +141,12 @@ class ChallengesFragment : Fragment() {
         }
     }
 
-    private fun openSheet(challenge: Challenge) {
-        ChallengeSheet.newInstance(challenge.id).show(parentFragmentManager, ChallengeSheet.TAG)
+    private fun openSheet(challenge: Challenge) = openSheet(challenge.id)
+
+    private fun openSheet(challengeId: String) {
+        val existing = parentFragmentManager.findFragmentByTag(ChallengeSheet.TAG)
+        if (existing is ChallengeSheet) existing.dismissAllowingStateLoss()
+        ChallengeSheet.newInstance(challengeId).show(parentFragmentManager, ChallengeSheet.TAG)
     }
 
     override fun onDestroyView() {

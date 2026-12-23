@@ -83,6 +83,7 @@
     <string name="profile_dialect_hint">Coaching dialect</string>
     <string name="share_chooser">Share progress</string>
 
+    <string name="link_invalid">That link doesn\'t point to anything in B.I.Lab.</string>
     <!-- Content descriptions -->
     <string name="cd_orcid">Open ORCID profile</string>
     <string name="cd_coach_avatar">Dr.El fadil (د. الفاضل) avatar</string>
