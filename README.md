@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Package** | `com.brainsait.bilab` |
-| **Version** | 2.0.0 (versionCode 3) |
+| **Version** | 2.1.0 (versionCode 4) |
 | **Min SDK** | 24 (Android 7.0) |
 | **Target / Compile SDK** | 36 |
 | **Permissions** | None requested (no INTERNET; ORCID / website links open in the browser) |
@@ -13,7 +13,7 @@
 
 ## Download
 
-Latest signed APK: [**B.I.Lab 2.0.0**](https://github.com/Fadil369/bilab-android/releases/tag/v2.0.0) — `bilab-2.0.0.apk` (1.9 MB) with `SHA256SUMS.txt`.
+Latest signed APK: [**B.I.Lab 2.1.0**](https://github.com/Fadil369/bilab-android/releases/tag/v2.1.0) — `bilab-2.1.0.apk` (~1.9 MB) with `SHA256SUMS.txt`. Get it from the [B.I.Lab Programs "Get the app" card](https://fadil369.github.io/bilab/programs/#app).
 
 ## Screenshots
 
@@ -27,7 +27,7 @@ Latest signed APK: [**B.I.Lab 2.0.0**](https://github.com/Fadil369/bilab-android
 
 ## What's inside
 
-- **Fadil — dialect-aware coach.** Greeting and daily tip adapt to the chosen Arabic dialect (MSA / Najdi / Hijazi) or English, and to the learner's name and time of day.
+- **Dr.El fadil (د. الفاضل) — dialect-aware coach.** Greeting and daily tip adapt to the chosen Arabic dialect (MSA / Najdi / Hijazi) or English, and to the learner's name and time of day.
 - **Challenge feed.** All ten B.I.Lab programs (BedSense Arduino monitoring → Health Digital Transformation) with track filters, per-challenge detail sheets, outcomes and XP.
 - **Badge wallet.** Maker → Builder → Clinical Builder → Lead → Fellow. Levels unlock at XP thresholds; earned badges record their date. Evidence, not attendance.
 - **Profile & settings.** Display name, app language (persisted per app, also exposed to Android 13+ per-app language settings via `localeConfig`), coaching dialect, share progress, reset progress.

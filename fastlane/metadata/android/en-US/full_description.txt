@@ -1,0 +1,21 @@
+B.I.Lab is the BrainSAIT Innovation Lab companion for Android — a bilingual (English / العربية) learning app that turns the lab's ten healthcare technology programs into something you can actually finish.
+
+CHALLENGES THAT END IN EVIDENCE
+Ten challenge-based programs across health IoT and embedded systems, clinical AI and data, digital health products, trust and compliance, robotics, and executive transformation. Each challenge carries its duration, XP reward and the concrete outcomes you will build — from an Arduino bed-care monitor to FHIR R4 interoperability, a smart Arabic voice front desk, and provider registry engineering. Filter by track and mark challenges complete as you ship.
+
+A COACH WHO SPEAKS YOUR DIALECT
+Your coach is Dr.El fadil (د. الفاضل). Greetings and daily tips adapt to Modern Standard Arabic, Najdi, Hijazi or English, and to your name and time of day. It is a small, focused coach: practical nudges for the build in front of you, not a chatbot.
+
+A BADGE WALLET BUILT ON THRESHOLDS
+Earn XP for every completed challenge and climb the ladder: Maker, Builder, Clinical Builder, Lead, Fellow. The wallet shows your current level, a progress ring toward the next badge, the XP remaining, and the date each badge was earned. Evidence, not attendance.
+
+DESIGNED FOR THE REGION
+- Full right-to-left Arabic with mirrored layouts, plus per-app language in Android 13+ settings.
+- A dark "Clinical Aurora" identity, Space Grotesk display type and Material 3 components.
+- Large touch targets, content descriptions and text scaling support.
+- Works completely offline: progress stays on your device, no account, no ads, no permissions requested.
+
+PRIVATE BY DEFAULT
+Everything you mark complete, your name, language and dialect are stored only in the app's private storage. You can reset progress at any time from Profile. Read the policy at https://fadil369.github.io/bilab/privacy/
+
+B.I.Lab is built by BrainSAIT Ltd, Riyadh, Saudi Arabia, and designed to onboard onto university and academy programs with partner institutions. Programs: https://fadil369.github.io/bilab/programs/

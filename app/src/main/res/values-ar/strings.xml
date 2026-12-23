@@ -16,7 +16,8 @@
     <string name="lang_ar">العربية</string>
 
     <!-- Coach -->
-    <string name="coach_name">فاديل</string>
+    <string name="coach_name">Dr.El fadil (د. الفاضل)</string>
+    <string name="coach_monogram">د</string>
     <string name="coach_role">مدربك في مختبر B.I.Lab · يراعي اللهجة</string>
     <string name="dialect_label">اللهجة التدريبية</string>
     <string name="dialect_msa">الفصحى</string>
@@ -62,7 +63,7 @@
     <!-- Profile -->
     <string name="profile_title">الملف</string>
     <string name="profile_name_label">اسمك</string>
-    <string name="profile_name_hint">كيف يناديك فاديل؟</string>
+    <string name="profile_name_hint">كيف يناديك Dr.El fadil (د. الفاضل)؟</string>
     <string name="profile_save">حفظ</string>
     <string name="profile_saved">تم الحفظ</string>
     <string name="settings_title">الإعدادات</string>
@@ -84,7 +85,7 @@
 
     <!-- Content descriptions -->
     <string name="cd_orcid">افتح ملف ORCID</string>
-    <string name="cd_coach_avatar">صورة فاديل</string>
+    <string name="cd_coach_avatar">صورة Dr.El fadil (د. الفاضل)</string>
     <string name="cd_website">افتح برامج B.I.Lab</string>
     <string name="cd_share">شارك التقدم</string>
     <string name="cd_back">رجوع</string>

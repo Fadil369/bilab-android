@@ -23,3 +23,8 @@ device-check.png
 
 # Release artifacts
 *.apk
+*.aab
+
+# Play Console service-account keys
+play-service-account*.json
+

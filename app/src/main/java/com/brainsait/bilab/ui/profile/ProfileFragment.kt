@@ -138,8 +138,8 @@ class ProfileFragment : Fragment() {
     @Suppress("DEPRECATION")
     private fun appVersionName(): String = runCatching {
         requireContext().packageManager.getPackageInfo(requireContext().packageName, 0).versionName
-            ?: "2.0.0"
-    }.getOrDefault("2.0.0")
+            ?: "2.1.0"
+    }.getOrDefault("2.1.0")
 
     override fun onDestroyView() {
         super.onDestroyView()

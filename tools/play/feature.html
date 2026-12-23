@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face{font-family:"SG";src:url("../../app/src/main/res/font/spacegrotesk_bold.ttf");font-weight:700;}
+  @font-face{font-family:"SG";src:url("../../app/src/main/res/font/spacegrotesk_semibold.ttf");font-weight:600;}
+  @font-face{font-family:"SG";src:url("../../app/src/main/res/font/spacegrotesk_medium.ttf");font-weight:500;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{width:1024px;height:500px;overflow:hidden;}
+  body{
+    font-family:"SG","SF Arabic","Geeza Pro",sans-serif;
+    color:#F8FAFC;
+    background:
+      radial-gradient(600px 420px at 8% -20%, rgba(46,107,230,.55), transparent 60%),
+      radial-gradient(520px 380px at 96% 112%, rgba(94,234,212,.32), transparent 62%),
+      #050914;
+    position:relative;
+  }
+  .wrap{position:absolute;inset:0;display:flex;align-items:center;gap:44px;padding:0 72px;}
+  .icon{width:232px;height:232px;border-radius:56px;box-shadow:0 30px 70px rgba(0,0,0,.55);flex:none;}
+  h1{font-size:96px;font-weight:700;letter-spacing:-.03em;line-height:1;}
+  .sub{margin-top:16px;font-size:34px;font-weight:500;color:#94A3BD;}
+  .coach{margin-top:22px;font-size:30px;font-weight:600;color:#ECC232;}
+  .coach .ar{font-family:"SF Arabic","Geeza Pro",sans-serif;font-weight:600;}
+  .meta{margin-top:26px;font-size:26px;font-weight:500;color:#5EEAD4;}
+  .orcid{position:absolute;left:72px;bottom:26px;font-size:22px;font-weight:500;color:#A6CE39;letter-spacing:.02em;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="icon" src="../../app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="">
+    <div>
+      <h1>B.I.Lab</h1>
+      <div class="sub">BrainSAIT Innovation Lab</div>
+      <div class="coach">Coach&nbsp; Dr.El fadil <span class="ar">(د. الفاضل)</span></div>
+      <div class="meta">10 challenges&nbsp; ·&nbsp; 5 badges&nbsp; ·&nbsp; English / العربية</div>
+    </div>
+  </div>
+  <div class="orcid">ORCID 0009-0003-7485-3575</div>
+</body>
+</html>

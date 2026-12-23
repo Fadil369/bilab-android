@@ -1,3 +1,12 @@
+# B.I.Lab 2.1.0 — release notes
+
+Coach identity and store-readiness update.
+
+- **Coach name** is now **Dr.El fadil (د. الفاضل)** in the coach header, profile prompt, avatar content description and both English and Arabic resources. The avatar monogram follows the app language (`F` / `د`).
+- **Get the app**: the B.I.Lab Programs site now carries a "Get the app" card that installs this release, with the Google Play listing URL pre-wired in the same link.
+- **Privacy policy** published at https://fadil369.github.io/bilab/privacy/ for store listing and data-safety review.
+- Version 2.1.0, versionCode 4, package `com.brainsait.bilab`. Signed with the same release key as 2.0.0, so it installs over it as an update.
+
 # B.I.Lab 2.0.0 — release notes
 
 The first production release of the redesigned **B.I.Lab** Android app.
@@ -6,7 +15,7 @@ The first production release of the redesigned **B.I.Lab** Android app.
 
 - **New visual identity** — BrainSAIT "Clinical Aurora" design system: ink base, electric-blue hero gradient, gold/cyan accents, Space Grotesk display type, Material 3 components.
 - **New information architecture** — four tabs: Coach, Challenges, Badges, Profile, with preserved scroll state and predictive-back friendly navigation.
-- **Dialect-aware coach (Fadil)** — greeting and daily tip adapt to MSA / Najdi / Hijazi or English, plus the learner's name and time of day.
+- **Dialect-aware coach — Dr.El fadil (د. الفاضل)** — greeting and daily tip adapt to MSA / Najdi / Hijazi or English, plus the learner's name and time of day.
 - **Challenge feed** — all 10 B.I.Lab programs with track filters, detail bottom sheets, three learning outcomes per challenge and XP rewards.
 - **Badge wallet** — Maker → Builder → Clinical Builder → Lead → Fellow ladder with progress ring, thresholds and earned dates.
 - **Bilingual by design** — full English/Arabic resources, RTL mirroring, per-app language (Android 13+ settings aware), persisted across restarts.
