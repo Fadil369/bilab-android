@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">B.I.Lab</string>
+    <string name="brand_sub">BrainSAIT Innovation Lab</string>
+
+    <!-- Navigation -->
+    <string name="nav_coach">Coach</string>
+    <string name="nav_challenges">Challenges</string>
+    <string name="nav_badges">Badges</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Language -->
+    <string name="lang_switch">العربية</string>
+    <string name="language_label">Language</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+
+    <!-- Coach -->
+    <string name="coach_name">Fadil</string>
+    <string name="coach_role">Your B.I.Lab coach · dialect-aware</string>
+    <string name="dialect_label">Coaching dialect</string>
+    <string name="dialect_msa">MSA</string>
+    <string name="dialect_najdi">Najdi</string>
+    <string name="dialect_hijazi">Hijazi</string>
+    <string name="tip_title">Tip of the day</string>
+    <string name="next_up_title">Next up</string>
+    <string name="next_up_empty">All challenges complete — you are at the top of the ladder.</string>
+    <string name="continue_cta">Continue</string>
+    <string name="stat_xp">XP</string>
+    <string name="stat_done">Done</string>
+    <string name="stat_badge">Badge</string>
+    <string name="orcid_label">ORCID iD</string>
+    <string name="orcid_value">0009-0003-7485-3575</string>
+
+    <!-- Challenges -->
+    <string name="challenges_title">Challenge feed</string>
+    <string name="challenges_sub">Complete challenges to earn XP and climb the badge ladder</string>
+    <string name="challenges_progress">%1$d of %2$d complete · %3$d XP</string>
+    <string name="filter_all">All</string>
+    <string name="challenge_weeks">%1$d weeks</string>
+    <string name="challenge_xp">+%1$d XP</string>
+    <string name="action_complete">Mark complete</string>
+    <string name="action_done">Done</string>
+    <string name="already_done">Already completed</string>
+    <string name="detail_outcomes">What you will build</string>
+    <string name="detail_close">Close</string>
+    <string name="badge_unlocked">Badge unlocked: %1$s</string>
+    <string name="empty_filter">No challenges in this track yet.</string>
+
+    <!-- Badges -->
+    <string name="badges_title">Badge wallet</string>
+    <string name="badges_current">Current level</string>
+    <string name="badges_xp">%1$d XP</string>
+    <string name="badges_to_next">%1$d XP to «%2$s»</string>
+    <string name="badges_max">Peak reached: Fellow</string>
+    <string name="badges_first_rank">First rank</string>
+    <string name="badges_earned_on">Earned · %1$s</string>
+    <string name="badges_locked">Locked</string>
+    <string name="badges_evidence">Badges are earned with evidence: each completed challenge adds XP, and levels unlock at thresholds — not attendance.</string>
+    <string name="badges_percent">%1$d%%</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_name_label">Your name</string>
+    <string name="profile_name_hint">How should Fadil greet you?</string>
+    <string name="profile_save">Save</string>
+    <string name="profile_saved">Saved</string>
+    <string name="settings_title">Settings</string>
+    <string name="about_title">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_website">B.I.Lab programs</string>
+    <string name="about_share">Share my progress</string>
+    <string name="share_text">I am a %1$s at B.I.Lab with %2$d XP. Join the lab: %3$s</string>
+    <string name="reset_title">Reset progress</string>
+    <string name="reset_confirm_title">Reset progress?</string>
+    <string name="reset_confirm_msg">This clears your completed challenges, XP and badges on this device. It cannot be undone.</string>
+    <string name="reset_confirm_yes">Reset</string>
+    <string name="cancel">Cancel</string>
+    <string name="reset_done">Progress reset</string>
+    <string name="profile_identity_title">Builder identity</string>
+    <string name="profile_language_hint">App language</string>
+    <string name="profile_dialect_hint">Coaching dialect</string>
+    <string name="share_chooser">Share progress</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_orcid">Open ORCID profile</string>
+    <string name="cd_coach_avatar">Fadil avatar</string>
+    <string name="cd_website">Open B.I.Lab programs</string>
+    <string name="cd_share">Share progress</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_badge_earned">Badge earned</string>
+    <string name="cd_badge_locked">Badge locked</string>
+</resources>

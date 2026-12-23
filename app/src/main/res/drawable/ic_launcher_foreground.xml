@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.8"
+        android:scaleY="0.8">
+        <!-- liquid -->
+        <path
+            android:fillColor="#26FFFFFF"
+            android:pathData="M38.5,68H69.5L76,82Q77,86 73,86H35Q31,86 32,82Z" />
+        <!-- flask outline -->
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="4.5"
+            android:strokeLineJoin="round"
+            android:strokeLineCap="round"
+            android:fillColor="#00000000"
+            android:pathData="M49,28H59V46L76,82Q77,86 73,86H35Q31,86 32,82L49,46Z" />
+        <!-- heartbeat pulse -->
+        <path
+            android:strokeColor="#FFECC232"
+            android:strokeWidth="4.5"
+            android:strokeLineJoin="round"
+            android:strokeLineCap="round"
+            android:fillColor="#00000000"
+            android:pathData="M41,76H47L51,67L56,83L60,73H67" />
+    </group>
+</vector>

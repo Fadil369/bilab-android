@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">B.I.Lab</string>
+    <string name="brand_sub">مختبر BrainSAIT للابتكار</string>
+
+    <!-- Navigation -->
+    <string name="nav_coach">المدرب</string>
+    <string name="nav_challenges">التحديات</string>
+    <string name="nav_badges">الشارات</string>
+    <string name="nav_profile">الملف</string>
+
+    <!-- Language -->
+    <string name="lang_switch">English</string>
+    <string name="language_label">اللغة</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+
+    <!-- Coach -->
+    <string name="coach_name">فاديل</string>
+    <string name="coach_role">مدربك في مختبر B.I.Lab · يراعي اللهجة</string>
+    <string name="dialect_label">اللهجة التدريبية</string>
+    <string name="dialect_msa">الفصحى</string>
+    <string name="dialect_najdi">نجدية</string>
+    <string name="dialect_hijazi">حجازية</string>
+    <string name="tip_title">نصيحة اليوم</string>
+    <string name="next_up_title">التالي</string>
+    <string name="next_up_empty">أنجزت كل التحديات — أنت في قمة السلّم.</string>
+    <string name="continue_cta">متابعة</string>
+    <string name="stat_xp">نقطة</string>
+    <string name="stat_done">مكتمل</string>
+    <string name="stat_badge">الشارة</string>
+    <string name="orcid_label">معرّف ORCID</string>
+    <string name="orcid_value">0009-0003-7485-3575</string>
+
+    <!-- Challenges -->
+    <string name="challenges_title">تدفق التحديات</string>
+    <string name="challenges_sub">أنجز التحديات لكسب النقاط وصعود سلّم الشارات</string>
+    <string name="challenges_progress">%1$d من %2$d مكتمل · %3$d نقطة</string>
+    <string name="filter_all">الكل</string>
+    <string name="challenge_weeks">%1$d أسابيع</string>
+    <string name="challenge_xp">+%1$d نقطة</string>
+    <string name="action_complete">أكمل التحدي</string>
+    <string name="action_done">مكتمل</string>
+    <string name="already_done">مكتمل بالفعل</string>
+    <string name="detail_outcomes">ما الذي ستبنيه</string>
+    <string name="detail_close">إغلاق</string>
+    <string name="badge_unlocked">شارة جديدة: %1$s</string>
+    <string name="empty_filter">لا توجد تحديات في هذا المسار بعد.</string>
+
+    <!-- Badges -->
+    <string name="badges_title">محفظة الشارات</string>
+    <string name="badges_current">المستوى الحالي</string>
+    <string name="badges_xp">%1$d نقطة</string>
+    <string name="badges_to_next">متبقي %1$d نقطة لشارة «%2$s»</string>
+    <string name="badges_max">وصلت للذروة: زميل</string>
+    <string name="badges_first_rank">الدرجة الأولى</string>
+    <string name="badges_earned_on">مُمنوحة · %1$s</string>
+    <string name="badges_locked">مقفلة</string>
+    <string name="badges_evidence">الشارات تُمنح بالدليل: كل تحدي مكتمل يضيف نقاطًا، والمستوى يصعد عند العتبات — ليس بالحضور.</string>
+    <string name="badges_percent">%1$d%%</string>
+
+    <!-- Profile -->
+    <string name="profile_title">الملف</string>
+    <string name="profile_name_label">اسمك</string>
+    <string name="profile_name_hint">كيف يناديك فاديل؟</string>
+    <string name="profile_save">حفظ</string>
+    <string name="profile_saved">تم الحفظ</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="about_title">عن التطبيق</string>
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_website">برامج B.I.Lab</string>
+    <string name="about_share">شارك تقدمي</string>
+    <string name="share_text">أنا %1$s في B.I.Lab ولدي %2$d نقطة. انضم للمختبر: %3$s</string>
+    <string name="reset_title">إعادة ضبط التقدم</string>
+    <string name="reset_confirm_title">إعادة ضبط التقدم؟</string>
+    <string name="reset_confirm_msg">سيؤدي هذا إلى مسح التحديات المكتملة والنقاط والشارات على هذا الجهاز، ولا يمكن التراجع.</string>
+    <string name="reset_confirm_yes">إعادة ضبط</string>
+    <string name="cancel">إلغاء</string>
+    <string name="reset_done">تمت إعادة الضبط</string>
+    <string name="profile_identity_title">هوية الباني</string>
+    <string name="profile_language_hint">لغة التطبيق</string>
+    <string name="profile_dialect_hint">اللهجة التدريبية</string>
+    <string name="share_chooser">شارك تقدمك</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_orcid">افتح ملف ORCID</string>
+    <string name="cd_coach_avatar">صورة فاديل</string>
+    <string name="cd_website">افتح برامج B.I.Lab</string>
+    <string name="cd_share">شارك التقدم</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_badge_earned">شارة ممنوحة</string>
+    <string name="cd_badge_locked">شارة مقفلة</string>
+</resources>

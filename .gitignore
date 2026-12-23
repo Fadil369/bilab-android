@@ -1,0 +1,22 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.log
+
+# Local machine config
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Scratch screenshots from device testing
+shot-*.png
+device-check.png

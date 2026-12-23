@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Bilab" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_deep</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorOnSecondary">@color/ink</item>
+        <item name="colorTertiary">@color/cyan</item>
+        <item name="colorOnTertiary">@color/ink</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_2</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/stroke_strong</item>
+        <item name="colorError">@color/orange</item>
+        <item name="android:colorBackground">@color/ink</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Bilab.Dialog</item>
+        <item name="snackbarStyle">@style/Widget.Bilab.Snackbar</item>
+        <item name="android:fontFamily">@font/spacegrotesk_medium</item>
+    </style>
+
+    <style name="Widget.Bilab.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="backgroundTint">@color/surface_3</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Theme.Bilab.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ink</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_mark</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/primary_deep</item>
+        <item name="postSplashScreenTheme">@style/Theme.Bilab</item>
+    </style>
+
+    <style name="ThemeOverlay.Bilab.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/surface_2</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorPrimary">@color/gold</item>
+    </style>
+
+    <!-- Typography -->
+    <style name="TextAppearance.Bilab.Display" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/spacegrotesk_bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.Bilab.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/spacegrotesk_semibold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TextAppearance.Bilab.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/spacegrotesk_semibold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="TextAppearance.Bilab.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="TextAppearance.Bilab.Label" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/spacegrotesk_semibold</item>
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Chips -->
+    <style name="Widget.Bilab.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="chipStrokeColor">@color/chip_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="chipStartPadding">14dp</item>
+        <item name="chipEndPadding">14dp</item>
+        <item name="ensureMinTouchTargetSize">true</item>
+    </style>
+
+    <style name="Widget.Bilab.Button" parent="Widget.Material3.Button">
+        <item name="android:letterSpacing">0</item>
+        <item name="cornerRadius">999dp</item>
+    </style>
+
+    <style name="Widget.Bilab.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:letterSpacing">0</item>
+        <item name="cornerRadius">999dp</item>
+    </style>
+
+    <style name="Widget.Bilab.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:letterSpacing">0</item>
+        <item name="cornerRadius">999dp</item>
+    </style>
+
+    <style name="Widget.Bilab.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.Bilab.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/primary_deep</item>
+    </style>
+</resources>
