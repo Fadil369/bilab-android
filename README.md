@@ -11,6 +11,10 @@
 | **Permissions** | None requested (no INTERNET; ORCID / website links open in the browser) |
 | **Size (release)** | ~1.9 MB (R8 minified + resource shrunk) |
 
+## Download
+
+Latest signed APK: [**B.I.Lab 2.0.0**](https://github.com/Fadil369/bilab-android/releases/tag/v2.0.0) — `bilab-2.0.0.apk` (1.9 MB) with `SHA256SUMS.txt`.
+
 ## Screenshots
 
 | Splash | Coach (home) | Challenge feed | Challenge detail |
