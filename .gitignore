@@ -28,3 +28,6 @@ device-check.png
 # Play Console service-account keys
 play-service-account*.json
 
+
+# Python tooling cache
+__pycache__/
