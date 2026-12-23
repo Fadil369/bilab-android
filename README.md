@@ -15,6 +15,12 @@
 
 Latest signed APK: [**B.I.Lab 2.1.0**](https://github.com/Fadil369/bilab-android/releases/tag/v2.1.0) — `bilab-2.1.0.apk` (~1.9 MB) with `SHA256SUMS.txt`. Get it from the [B.I.Lab Programs "Get the app" card](https://fadil369.github.io/bilab/programs/#app).
 
+## Google Play
+
+The signed App Bundle and the store listing kit (en-US + ar texts, 512² icon, 1024×500 feature graphic, five phone screenshots) live in `fastlane/metadata/android/`. Track plan, upload commands and the current account status are in [docs/PLAY_RELEASE.md](docs/PLAY_RELEASE.md).
+
+The Play listing is not live yet: no Play Console developer account exists for the signing owner, so the website "Get the app" card currently installs the signed APK from GitHub Releases, with the Play listing URL pre-wired behind `data-play-live`.
+
 ## Screenshots
 
 | Splash | Coach (home) | Challenge feed | Challenge detail |
