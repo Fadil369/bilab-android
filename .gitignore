@@ -31,3 +31,8 @@ play-service-account*.json
 
 # Python tooling cache
 __pycache__/
+
+# local scratch
+*.txt
+!dist/SHA256SUMS.txt
+!RELEASE_NOTES.md
