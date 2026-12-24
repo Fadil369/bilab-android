@@ -13,6 +13,7 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.brainsait.bilab.R
 import com.brainsait.bilab.data.BadgeLogic
+import com.brainsait.bilab.data.DeepLinks
 import com.brainsait.bilab.data.Dialect
 import com.brainsait.bilab.data.Lang
 import com.brainsait.bilab.data.ProgressState
@@ -20,9 +21,11 @@ import com.brainsait.bilab.databinding.FragmentProfileBinding
 import com.brainsait.bilab.util.ORCID_URL
 import com.brainsait.bilab.util.TELEGRAM_URL
 import com.brainsait.bilab.util.WEBSITE_URL
+import com.brainsait.bilab.util.cancelReminder
 import com.brainsait.bilab.util.currentLang
 import com.brainsait.bilab.util.openUrl
 import com.brainsait.bilab.util.repo
+import com.brainsait.bilab.util.scheduleReminder
 import com.brainsait.bilab.util.snack
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlinx.coroutines.launch
@@ -32,6 +35,11 @@ class ProfileFragment : Fragment() {
     private var _binding: FragmentProfileBinding? = null
     private val binding get() = _binding!!
     private var rendering = false
+
+    private val reminderPermission =
+        registerForActivityResult(androidx.activity.result.contract.ActivityResultContracts.RequestPermission()) {
+            // Delivery follows the user's choice; the work itself stays scheduled either way.
+        }
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -75,6 +83,28 @@ class ProfileFragment : Fragment() {
         binding.rowOrcid.setOnClickListener { ctx.openUrl(ORCID_URL) }
         binding.rowTelegram.setOnClickListener { ctx.openUrl(TELEGRAM_URL) }
         binding.rowShare.setOnClickListener { shareProgress() }
+
+        val prefs = ctx.getSharedPreferences("bilab", android.content.Context.MODE_PRIVATE)
+        binding.switchReminder.isChecked = prefs.getBoolean("reminder_on", false)
+        binding.switchReminder.setOnCheckedChangeListener { _, on ->
+            if (prefs.getBoolean("reminder_on", false) == on) return@setOnCheckedChangeListener
+            prefs.edit().putBoolean("reminder_on", on).apply()
+            val nav = requireActivity().findViewById<View>(R.id.bottom_nav)
+            if (on) {
+                if (android.os.Build.VERSION.SDK_INT >= 33 &&
+                    androidx.core.content.ContextCompat.checkSelfPermission(
+                        ctx, android.Manifest.permission.POST_NOTIFICATIONS
+                    ) != android.content.pm.PackageManager.PERMISSION_GRANTED
+                ) {
+                    reminderPermission.launch(android.Manifest.permission.POST_NOTIFICATIONS)
+                }
+                scheduleReminder(ctx.applicationContext)
+                view.snack(getString(R.string.reminder_on), nav)
+            } else {
+                cancelReminder(ctx.applicationContext)
+                view.snack(getString(R.string.reminder_off), nav)
+            }
+        }
 
         binding.btnReset.setOnClickListener {
             MaterialAlertDialogBuilder(ctx)
@@ -129,7 +159,7 @@ class ProfileFragment : Fragment() {
         val lang = ctx.currentLang()
         val state = ctx.repo.state.value
         val badge = BadgeLogic.current(state.xp).name.get(lang)
-        val text = getString(R.string.share_text, badge, state.xp, WEBSITE_URL)
+        val text = getString(R.string.share_text, badge, state.xp, DeepLinks.shareLink("challenges"))
         val send = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
             putExtra(Intent.EXTRA_TEXT, text)

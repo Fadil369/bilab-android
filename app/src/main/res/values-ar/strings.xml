@@ -74,6 +74,7 @@
     <string name="about_version">الإصدار %1$s</string>
     <string name="about_website">برامج B.I.Lab</string>
     <string name="about_telegram">مساعد تليجرام</string>
+    <string name="about_reminder">تذكير يومي للممارسة</string>
     <string name="about_share">شارك تقدمي</string>
     <string name="share_text">أنا %1$s في B.I.Lab ولدي %2$d نقطة. انضم للمختبر: %3$s</string>
     <string name="reset_title">إعادة ضبط التقدم</string>
@@ -86,6 +87,11 @@
     <string name="profile_language_hint">لغة التطبيق</string>
     <string name="profile_dialect_hint">اللهجة التدريبية</string>
     <string name="share_chooser">شارك تقدمك</string>
+    <string name="reminder_channel">تذكيرات الممارسة</string>
+    <string name="reminder_title">حان وقت الممارسة</string>
+    <string name="reminder_text">افتح B.I.Lab واستمر في سلسلة تقدمك.</string>
+    <string name="reminder_on">التذكير اليومي مفعّل</string>
+    <string name="reminder_off">التذكير اليومي متوقف</string>
 
     <string name="link_invalid">هذا الرابط لا يشير إلى أي شيء في B.I.Lab.</string>
     <!-- Content descriptions -->
@@ -93,6 +99,7 @@
     <string name="cd_coach_avatar">صورة Dr.El fadil (د. الفاضل)</string>
     <string name="cd_website">افتح برامج B.I.Lab</string>
     <string name="cd_telegram">افتح مساعد B.I.Lab على تليجرام</string>
+    <string name="cd_reminder">تشغيل أو إيقاف التذكير اليومي للممارسة</string>
     <string name="cd_share">شارك التقدم</string>
     <string name="cd_back">رجوع</string>
     <string name="cd_badge_earned">شارة ممنوحة</string>

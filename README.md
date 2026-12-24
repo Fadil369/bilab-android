@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Package** | `com.brainsait.bilab` |
-| **Version** | 2.3.0 (versionCode 6) |
+| **Version** | 2.4.0 (versionCode 7) |
 | **Min SDK** | 24 (Android 7.0) |
 | **Target / Compile SDK** | 36 |
 | **Permissions** | None requested (no INTERNET; ORCID / website links open in the browser) |
@@ -13,7 +13,7 @@
 
 ## Download
 
-Latest signed APK: [**B.I.Lab 2.3.0**](https://github.com/Fadil369/bilab-android/releases/tag/v2.3.0) — `bilab-2.3.0.apk` (~1.9 MB) with `SHA256SUMS.txt`. Get it from the [B.I.Lab Programs "Get the app" card](https://fadil369.github.io/bilab/programs/#app).
+Latest signed APK: [**B.I.Lab 2.4.0**](https://github.com/Fadil369/bilab-android/releases/tag/v2.4.0) — `bilab-2.4.0.apk` (~1.9 MB) with `SHA256SUMS.txt`. Get it from the [B.I.Lab Programs "Get the app" card](https://fadil369.github.io/bilab/programs/#app).
 
 ## Google Play
 

@@ -1,3 +1,12 @@
+# B.I.Lab 2.4.0 — release notes
+
+Reminder automation and richer sharing.
+
+- **Daily practice reminder**: Profile → About has a reminder switch. It asks for the Android 13+ notification permission, then schedules a daily WorkManager notification ("Time to practice") that opens the app. Turning it off cancels the work; the choice persists.
+- **Share my progress now carries your context**: the shared line includes your badge, XP and `https://fadil369.github.io/bilab/app/?to=challenges` — the recipient lands on the challenge feed (or the install page).
+- Verified on device: toggle → permission prompt → grant → periodic `ReminderWorker` job scheduled, notification channel created; completing a challenge raised points 550 → 850.
+- Version 2.4.0, versionCode 7, package `com.brainsait.bilab`; signed with the same release key. 21 unit tests pass.
+
 # B.I.Lab 2.3.0 — release notes
 
 Telegram-connected update: the app, the web hand-off and the B.I.Lab Telegram assistant now carry your context with you.
