@@ -313,6 +313,42 @@
                 </LinearLayout>
 
                 <LinearLayout
+                    android:id="@+id/row_telegram"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:minHeight="48dp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:contentDescription="@null"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_telegram"
+                        app:tint="@color/cyan" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:text="@string/about_telegram"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@string/cd_telegram"
+                        android:src="@drawable/ic_chevron"
+                        app:tint="@color/text_muted" />
+                </LinearLayout>
+
+                <LinearLayout
                     android:id="@+id/row_share"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"

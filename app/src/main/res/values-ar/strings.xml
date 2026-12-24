@@ -45,6 +45,9 @@
     <string name="already_done">مكتمل بالفعل</string>
     <string name="detail_outcomes">ما الذي ستبنيه</string>
     <string name="detail_close">إغلاق</string>
+    <string name="detail_share">شارك التحدي</string>
+    <string name="share_challenge_text">%1$s في B.I.Lab — افتحه من هنا مباشرة: %2$s</string>
+    <string name="share_challenge_chooser">مشاركة التحدي</string>
     <string name="badge_unlocked">شارة جديدة: %1$s</string>
     <string name="empty_filter">لا توجد تحديات في هذا المسار بعد.</string>
 
@@ -70,6 +73,7 @@
     <string name="about_title">عن التطبيق</string>
     <string name="about_version">الإصدار %1$s</string>
     <string name="about_website">برامج B.I.Lab</string>
+    <string name="about_telegram">مساعد تليجرام</string>
     <string name="about_share">شارك تقدمي</string>
     <string name="share_text">أنا %1$s في B.I.Lab ولدي %2$d نقطة. انضم للمختبر: %3$s</string>
     <string name="reset_title">إعادة ضبط التقدم</string>
@@ -88,6 +92,7 @@
     <string name="cd_orcid">افتح ملف ORCID</string>
     <string name="cd_coach_avatar">صورة Dr.El fadil (د. الفاضل)</string>
     <string name="cd_website">افتح برامج B.I.Lab</string>
+    <string name="cd_telegram">افتح مساعد B.I.Lab على تليجرام</string>
     <string name="cd_share">شارك التقدم</string>
     <string name="cd_back">رجوع</string>
     <string name="cd_badge_earned">شارة ممنوحة</string>

@@ -1,5 +1,6 @@
 package com.brainsait.bilab.ui.challenges
 
+import android.content.Intent
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
@@ -21,6 +22,7 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.brainsait.bilab.R
 import com.brainsait.bilab.data.Catalog
+import com.brainsait.bilab.data.DeepLinks
 import com.brainsait.bilab.data.ProgressState
 import com.brainsait.bilab.databinding.SheetChallengeBinding
 import com.brainsait.bilab.util.currentLang
@@ -100,6 +102,17 @@ class ChallengeSheet : BottomSheetDialogFragment() {
         }
 
         binding.btnClose.setOnClickListener { dismiss() }
+        binding.btnShare.setOnClickListener {
+            val link = DeepLinks.shareLink("challenge/${challenge.id}")
+            val text = ctx.getString(R.string.share_challenge_text, challenge.title.get(lang), link)
+            val send = Intent(Intent.ACTION_SEND).apply {
+                type = "text/plain"
+                putExtra(Intent.EXTRA_TEXT, text)
+            }
+            runCatching {
+                startActivity(Intent.createChooser(send, ctx.getString(R.string.share_challenge_chooser)))
+            }
+        }
         binding.btnComplete.setOnClickListener {
             val earned = ctx.repo.complete(challenge.id)
             if (earned.isNotEmpty()) {

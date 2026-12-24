@@ -34,6 +34,21 @@ class DeepLinksTest {
         assertEquals(DeepLink.Track("mobile"), DeepLinks.parse("https://fadil369.github.io/bilab/app/?to=track/mobile"))
     }
 
+    @Test fun embeddedTrackQueryInTarget() {
+        // Older bot links embed the query inside the `to` target.
+        assertEquals(
+            DeepLink.Track("iot"),
+            DeepLinks.parse("https://fadil369.github.io/bilab/app/?to=challenges%3Ftrack%3Diot")
+        )
+    }
+
+    @Test fun shareLinkRoundTrip() {
+        assertEquals(DeepLink.Challenge("bedsense"), DeepLinks.parse(DeepLinks.shareLink("challenge/bedsense")))
+        assertEquals(DeepLink.Track("mobile"), DeepLinks.parse(DeepLinks.shareLink("track/mobile")))
+        assertEquals(DeepLink.Badges, DeepLinks.parse(DeepLinks.shareLink("badges")))
+        assertEquals(DeepLink.Coach, DeepLinks.parse(DeepLinks.shareLink("coach")))
+    }
+
     @Test fun rejectsUnknownTargetsAndHosts() {
         assertEquals(DeepLink.Invalid, DeepLinks.parse("bilab://open/challenge/does-not-exist"))
         assertEquals(DeepLink.Invalid, DeepLinks.parse("bilab://open/track/ZZZ"))

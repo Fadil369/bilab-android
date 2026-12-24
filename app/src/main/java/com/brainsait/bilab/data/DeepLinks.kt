@@ -2,6 +2,7 @@ package com.brainsait.bilab.data
 
 import java.net.URI
 import java.net.URLDecoder
+import java.net.URLEncoder
 
 /** Destinations that a Telegram/Lark bot message, web router or QR code can open. */
 sealed interface DeepLink {
@@ -27,6 +28,7 @@ object DeepLinks {
     const val HOST = "open"
     const val WEB_HOST = "fadil369.github.io"
     const val WEB_PREFIX = "/bilab/app"
+    const val WEB_BASE = "https://$WEB_HOST$WEB_PREFIX/"
 
     fun parse(raw: String?): DeepLink {
         val uri = runCatching { URI(raw?.trim().orEmpty()) }.getOrNull() ?: return DeepLink.Invalid
@@ -40,13 +42,19 @@ object DeepLinks {
         if (!fromScheme && !fromWeb) return DeepLink.Invalid
 
         val query = parseQuery(uri.rawQuery)
-        val target = when {
+        val rawTarget = when {
             query["to"]?.isNotBlank() == true -> query.getValue("to")
             fromScheme -> path
             else -> path.removePrefix(WEB_PREFIX)
         }
 
-        val segments = target.split('/')
+        // Older bot links embed a query in the target, e.g. `challenges?track=iot`.
+        val cut = rawTarget.indexOf('?')
+        val pathPart = if (cut >= 0) rawTarget.substring(0, cut) else rawTarget
+        val merged = query.toMutableMap()
+        if (cut >= 0) parseQuery(rawTarget.substring(cut + 1)).forEach { (key, value) -> merged.putIfAbsent(key, value) }
+
+        val segments = pathPart.split('/')
             .map { decode(it).trim() }
             .filter { it.isNotEmpty() }
 
@@ -60,7 +68,7 @@ object DeepLinks {
                 else DeepLink.Invalid
             }
             "challenges", "programs" -> {
-                val track = (query["track"] ?: segments.getOrNull(1))?.lowercase()
+                val track = (merged["track"] ?: segments.getOrNull(1))?.lowercase()
                 if (track != null && Catalog.trackById(track) != null) DeepLink.Track(track)
                 else DeepLink.Challenges
             }
@@ -72,6 +80,9 @@ object DeepLinks {
             else -> DeepLink.Invalid
         }
     }
+
+    /** Public https hand-off link: opens the app when installed, else the web hand-off page. */
+    fun shareLink(target: String): String = "$WEB_BASE?to=${URLEncoder.encode(target.trim(), "UTF-8")}"
 
     private fun parseQuery(raw: String?): Map<String, String> {
         if (raw.isNullOrBlank()) return emptyMap()

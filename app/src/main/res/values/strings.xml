@@ -45,6 +45,9 @@
     <string name="already_done">Already completed</string>
     <string name="detail_outcomes">What you will build</string>
     <string name="detail_close">Close</string>
+    <string name="detail_share">Share challenge</string>
+    <string name="share_challenge_text">%1$s at B.I.Lab — open it right here: %2$s</string>
+    <string name="share_challenge_chooser">Share challenge</string>
     <string name="badge_unlocked">Badge unlocked: %1$s</string>
     <string name="empty_filter">No challenges in this track yet.</string>
 
@@ -70,6 +73,7 @@
     <string name="about_title">About</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_website">B.I.Lab programs</string>
+    <string name="about_telegram">Telegram assistant</string>
     <string name="about_share">Share my progress</string>
     <string name="share_text">I am a %1$s at B.I.Lab with %2$d XP. Join the lab: %3$s</string>
     <string name="reset_title">Reset progress</string>
@@ -88,6 +92,7 @@
     <string name="cd_orcid">Open ORCID profile</string>
     <string name="cd_coach_avatar">Dr.El fadil (د. الفاضل) avatar</string>
     <string name="cd_website">Open B.I.Lab programs</string>
+    <string name="cd_telegram">Open the B.I.Lab Telegram assistant</string>
     <string name="cd_share">Share progress</string>
     <string name="cd_back">Back</string>
     <string name="cd_badge_earned">Badge earned</string>

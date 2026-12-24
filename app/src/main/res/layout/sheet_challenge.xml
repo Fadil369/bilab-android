@@ -85,6 +85,15 @@
         android:text="@string/action_complete" />
 
     <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_share"
+        style="@style/Widget.Bilab.Button.Outlined"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/detail_share"
+        app:icon="@drawable/ic_share" />
+
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_close"
         style="@style/Widget.Bilab.Button.Outlined"
         android:layout_width="match_parent"

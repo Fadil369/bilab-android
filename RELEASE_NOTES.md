@@ -1,3 +1,13 @@
+# B.I.Lab 2.3.0 — release notes
+
+Telegram-connected update: the app, the web hand-off and the B.I.Lab Telegram assistant now carry your context with you.
+
+- **Telegram assistant built in**: the Profile → About card opens `https://t.me/hack_369_bot?start=lab` — the bilingual B.I.Lab bot (programs, badge wallet, coach, app install).
+- **Share any challenge with its context**: the challenge sheet has a Share button that sends the challenge title plus `https://fadil369.github.io/bilab/app/?to=challenge/<id>` — the recipient's phone opens the app straight on that challenge (or the install page if the app is missing). Works with Telegram, WhatsApp and every other share target.
+- **More forgiving deep links**: `?to=challenges?track=iot` style targets from older bot messages now resolve to the right track instead of the error state.
+- Verified end to end on device: app → Telegram (`t.me/hack_369_bot?start=lab` opens the bot hub), bot keyboard → app (verified App Links), challenge sheet → system share sheet.
+- Version 2.3.0, versionCode 6, package `com.brainsait.bilab`; signed with the same release key as 2.0.0/2.1.0/2.2.0. 21 unit tests pass.
+
 # B.I.Lab 2.2.0 — release notes
 
 Deep-link and channel hand-off update.

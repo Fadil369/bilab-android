@@ -11,6 +11,7 @@ import com.google.android.material.snackbar.Snackbar
 
 const val ORCID_URL = "https://orcid.org/0009-0003-7485-3575"
 const val WEBSITE_URL = "https://fadil369.github.io/bilab/programs/"
+const val TELEGRAM_URL = "https://t.me/hack_369_bot?start=lab"
 
 val Context.repo: ProgressRepository
     get() = (applicationContext as BilabApp).repository

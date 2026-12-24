@@ -18,6 +18,7 @@ import com.brainsait.bilab.data.Lang
 import com.brainsait.bilab.data.ProgressState
 import com.brainsait.bilab.databinding.FragmentProfileBinding
 import com.brainsait.bilab.util.ORCID_URL
+import com.brainsait.bilab.util.TELEGRAM_URL
 import com.brainsait.bilab.util.WEBSITE_URL
 import com.brainsait.bilab.util.currentLang
 import com.brainsait.bilab.util.openUrl
@@ -72,6 +73,7 @@ class ProfileFragment : Fragment() {
 
         binding.rowWebsite.setOnClickListener { ctx.openUrl(WEBSITE_URL) }
         binding.rowOrcid.setOnClickListener { ctx.openUrl(ORCID_URL) }
+        binding.rowTelegram.setOnClickListener { ctx.openUrl(TELEGRAM_URL) }
         binding.rowShare.setOnClickListener { shareProgress() }
 
         binding.btnReset.setOnClickListener {
@@ -138,8 +140,8 @@ class ProfileFragment : Fragment() {
     @Suppress("DEPRECATION")
     private fun appVersionName(): String = runCatching {
         requireContext().packageManager.getPackageInfo(requireContext().packageName, 0).versionName
-            ?: "2.2.0"
-    }.getOrDefault("2.2.0")
+            ?: "2.3.0"
+    }.getOrDefault("2.3.0")
 
     override fun onDestroyView() {
         super.onDestroyView()
