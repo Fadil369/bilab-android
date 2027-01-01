@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">B.I.Lab</string>
+    <string name="bridge_title">ድልድዩ</string>
+    <string name="bridge_subtitle">አንድ ላብ። ሁለት ሀገራት። ሦስት ቋንቋዎች።</string>
+    <string name="join_bridge">ወደ ድልድዩ ይቀላቀሉ</string>
+    <string name="verify_doctor">ሐኪም ያረጋግጡ</string>
+    <string name="my_mdid">የእኔ MD.ID</string>
+    <string name="ideas">ሃሳቦች</string>
+    <string name="challenges">ውድድሮች</string>
+</resources>
